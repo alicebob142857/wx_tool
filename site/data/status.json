@@ -1,7 +1,7 @@
 {
   "state": "auth_required",
   "message": "微信公众号授权已过期，请在网页扫码恢复。",
-  "lastRunAt": "2026-12-02T17:10:07.586Z",
+  "lastRunAt": "2026-12-03T21:19:34.298Z",
   "auth": {
     "status": "expired",
     "expiresAt": null,
