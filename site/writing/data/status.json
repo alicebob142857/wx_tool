@@ -1,7 +1,7 @@
 {
   "state": "auth_required",
   "message": "微信公众号授权已过期，请在网页扫码后继续更新范文库。",
-  "lastRunAt": "2026-12-11T11:18:34.204Z",
+  "lastRunAt": "2026-12-12T11:39:29.421Z",
   "stats": {
     "accountsConfigured": 1,
     "accountsSucceeded": 0,
